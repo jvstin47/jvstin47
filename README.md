@@ -11,8 +11,8 @@
 
   <!-- Quick Action Badges -->
   <p align="center">
-    <a href="https://jvstin47.github.io/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-jvstin47.github.io-047857?style=flat-square&logo=safari&logoColor=white" alt="Portfolio" />
+    <a href="https://jvstin47.github.io/47/" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-jvstin47.github.io%2F47-047857?style=flat-square&logo=safari&logoColor=white" alt="Portfolio" />
     </a>
     &nbsp;
     <a href="https://github.com/jvstin47" target="_blank">
@@ -61,7 +61,7 @@ I enjoy building things that bridge software with low-level physical constraints
 > Autonomous Micro-UAV engineered for disaster zones with communication blackouts. Handles on-device thermal object detection and offline peer-to-peer telemetry over LoRa.
 >
 > **Stack:** Qualcomm RB5 · ThermalNet YOLOv8 · LoRa 915 MHz Mesh · Pixhawk FC  
-> **Links:** [Mission Cockpit ↗](https://phoenix-sar-uav.vercel.app) · [Case Study ↗](https://jvstin47.github.io/projects.html#p8) · [GitHub Code ↗](https://github.com/jvstin47/Phoenix-SIH26177-SAR-UAV)
+> **Links:** [Mission Cockpit ↗](https://phoenix-sar-uav.vercel.app) · [Case Study ↗](https://jvstin47.github.io/47/projects.html#p8) · [GitHub Code ↗](https://github.com/jvstin47/Phoenix-SIH26177-SAR-UAV)
 
 </details>
 
@@ -72,7 +72,7 @@ I enjoy building things that bridge software with low-level physical constraints
 > Immersive 3D planetary digital archive exploring humanity's permanent artifacts at *Statio Cognitum* (Apollo 12 & Surveyor 3). Powered by Three.js WebGL, authentic zero-atmosphere shadow physics, custom GLSL *Heiligenschein* retroreflective regolith shader, and NASA NTRS archival telemetry.
 >
 > **Stack:** Three.js · WebGL · GLSL Shaders · NASA NTRS Archives · Anime.js  
-> **Links:** [Live 3D Archive ↗](https://afterlight-rouge.vercel.app/) · [Case Study ↗](https://jvstin47.github.io/projects.html#p11) · [GitHub Code ↗](https://github.com/jvstin47/AfterLight)
+> **Links:** [Live 3D Archive ↗](https://afterlight-rouge.vercel.app/) · [Case Study ↗](https://jvstin47.github.io/47/projects.html#p11) · [GitHub Code ↗](https://github.com/jvstin47/AfterLight)
 
 </details>
 
@@ -83,7 +83,7 @@ I enjoy building things that bridge software with low-level physical constraints
 > Vectorized 10,000-pass Monte Carlo race strategy engine that models non-linear tyre wear curves and uses dynamic programming to evaluate optimal pit-stop windows against live FastF1 telemetry.
 >
 > **Stack:** Python · NumPy Vectorization · FastF1 API · React  
-> **Links:** [GitHub Code ↗](https://github.com/jvstin47/f1-monte-carlo-race-strategy-simulator) · [Case Study ↗](https://jvstin47.github.io/projects.html#p2)
+> **Links:** [GitHub Code ↗](https://github.com/jvstin47/f1-monte-carlo-race-strategy-simulator) · [Case Study ↗](https://jvstin47.github.io/47/projects.html#p2)
 
 </details>
 
@@ -94,7 +94,7 @@ I enjoy building things that bridge software with low-level physical constraints
 > Real-time 6-DoF spatial camera tracking and optical pose estimation engine engineered for virtual production pipelines and live broadcast cinematography (Problem Statement SIH26169).
 >
 > **Stack:** Computer Vision · 6-DoF Optical Pose · OpenCV · FreeD Protocol  
-> **Links:** [GitHub Code ↗](https://github.com/jvstin47/SIH-26169-Virtual-Camera-Tracking) · [Case Study ↗](https://jvstin47.github.io/projects.html#p10)
+> **Links:** [GitHub Code ↗](https://github.com/jvstin47/SIH-26169-Virtual-Camera-Tracking) · [Case Study ↗](https://jvstin47.github.io/47/projects.html#p10)
 
 </details>
 
@@ -105,7 +105,7 @@ I enjoy building things that bridge software with low-level physical constraints
 > Intelligent community health dispatch system that parses unstructured emergency requests, classifies urgency, and routes nearby responders. 1st Place Winner at ACM Vibefest 2026.
 >
 > **Stack:** Next.js · TypeScript · AI Triage Logic · Proximity Router  
-> **Links:** [GitHub Code ↗](https://github.com/jvstin47/AroggyaGram-3) · [Case Study ↗](https://jvstin47.github.io/projects.html#p1)
+> **Links:** [GitHub Code ↗](https://github.com/jvstin47/AroggyaGram-3) · [Case Study ↗](https://jvstin47.github.io/47/projects.html#p1)
 
 </details>
 
@@ -116,7 +116,7 @@ I enjoy building things that bridge software with low-level physical constraints
 > Tactile digital recreation of a physical Chinese Remainder Theorem modular lock with interactive dials, sliding latch mechanics, and high-framerate WebGL rendering.
 >
 > **Stack:** React · TypeScript · Three.js · Framer Motion · Number Theory  
-> **Links:** [Live Demo ↗](https://crt-chinese-reminder-theorem.vercel.app) · [Case Study ↗](https://jvstin47.github.io/projects.html#p5) · [GitHub Code ↗](https://github.com/jvstin47/CRT--Chinese-Reminder-Theorem)
+> **Links:** [Live Demo ↗](https://crt-chinese-reminder-theorem.vercel.app) · [Case Study ↗](https://jvstin47.github.io/47/projects.html#p5) · [GitHub Code ↗](https://github.com/jvstin47/CRT--Chinese-Reminder-Theorem)
 
 </details>
 
@@ -127,7 +127,7 @@ I enjoy building things that bridge software with low-level physical constraints
 > Interactive historical archive scrubbing 3,100+ frames at 60 FPS using hardware-accelerated Canvas 2D to commemorate Dr. Lakshmi Sahgal.
 >
 > **Stack:** Canvas 2D · React 19 · Frame Scrubber · Vite 5  
-> **Links:** [Live Site ↗](https://capt-lakshmi.vercel.app) · [Case Study ↗](https://jvstin47.github.io/projects.html#p6) · [GitHub Code ↗](https://github.com/jvstin47/Captain-Lakshmi-Invicta)
+> **Links:** [Live Site ↗](https://capt-lakshmi.vercel.app) · [Case Study ↗](https://jvstin47.github.io/47/projects.html#p6) · [GitHub Code ↗](https://github.com/jvstin47/Captain-Lakshmi-Invicta)
 
 </details>
 
@@ -138,7 +138,7 @@ I enjoy building things that bridge software with low-level physical constraints
 > Smart auto-rickshaw meter prototype fusing wheel tachometer interrupt pulses with GPS speed fallback and dynamic on-the-fly UPI QR generation.
 >
 > **Stack:** Flutter · Android Native · IoT Sensor Fusion · UPI Protocol  
-> **Links:** [GitHub Code ↗](https://github.com/jvstin47/AutoMeter) · [Case Study ↗](https://jvstin47.github.io/projects.html#p3)
+> **Links:** [GitHub Code ↗](https://github.com/jvstin47/AutoMeter) · [Case Study ↗](https://jvstin47.github.io/47/projects.html#p3)
 
 </details>
 
@@ -149,7 +149,7 @@ I enjoy building things that bridge software with low-level physical constraints
 > Native Android task architecture prototype built with Room DB and background WorkManager synchronization.
 >
 > **Stack:** Kotlin · Android Native · Room SQLite · WorkManager  
-> **Links:** [GitHub Code ↗](https://github.com/jvstin47/opportunity-android-task-planner) · [Case Study ↗](https://jvstin47.github.io/projects.html#p4)
+> **Links:** [GitHub Code ↗](https://github.com/jvstin47/opportunity-android-task-planner) · [Case Study ↗](https://jvstin47.github.io/47/projects.html#p4)
 
 </details>
 
@@ -160,7 +160,7 @@ I enjoy building things that bridge software with low-level physical constraints
 > Local MIR desktop application with Demucs v4 audio stem separation and BTC Transformer chord recognition. Built in collaboration with [@jerinjomy07](https://github.com/jerinjomy07).
 >
 > **Stack:** PyTorch · Demucs v4 · Electron · CUDA / Apple Silicon  
-> **Links:** [macOS Repo ↗](https://github.com/jvstin47/Song-Chord-Analyzer--Mac) · [Case Study ↗](https://jvstin47.github.io/projects.html#p7)
+> **Links:** [macOS Repo ↗](https://github.com/jvstin47/Song-Chord-Analyzer--Mac) · [Case Study ↗](https://jvstin47.github.io/47/projects.html#p7)
 
 </details>
 
@@ -171,7 +171,7 @@ I enjoy building things that bridge software with low-level physical constraints
 > Human vs AI Street Fighter II and Combat Cars — embedded deep RL policy running at 60 FPS inside classic Sega Genesis emulation on micro-hardware.
 >
 > **Stack:** Python · PPO Reinforcement Learning · RetroGym · Arduino Uno Q  
-> **Links:** [GitHub Code ↗](https://github.com/jvstin47/UNO-Q-Arena-Edge-AI-Retro-Gaming-on-Arduino-UNO-Q) · [Case Study ↗](https://jvstin47.github.io/projects.html#p9)
+> **Links:** [GitHub Code ↗](https://github.com/jvstin47/UNO-Q-Arena-Edge-AI-Retro-Gaming-on-Arduino-UNO-Q) · [Case Study ↗](https://jvstin47.github.io/47/projects.html#p9)
 
 </details>
 
