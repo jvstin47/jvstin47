@@ -37,7 +37,7 @@
 ```bash
 $ justin --status
 ⚡ Location:    Kerala, India
-🎓 Education:   2nd Year B.Tech CSE @ Amal Jyothi College of Engineering (Class of 2029)
+🎓 Education:   2nd Year B.Tech CSE @ Amal Jyothi (Class of 2029 · Principal's Honours List)
 🛠 Focus:       Web Development (HTML/CSS/Python) · UI Design (Figma/Canva) · Video & Ads
 🚀 Leadership:  Partner @ NEXIGEN STUDIOS · GDG Tech Team · AI Club Media Team · FOSS Execom
 ```
