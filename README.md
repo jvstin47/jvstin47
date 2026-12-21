@@ -11,8 +11,8 @@
 
   <!-- Quick Action Badges -->
   <p align="center">
-    <a href="https://jvstin47.github.io/47/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-jvstin47.github.io%2F47-047857?style=flat-square&logo=safari&logoColor=white" alt="Portfolio" />
+    <a href="https://jvstin47.vercel.app" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-jvstin47.vercel.app-047857?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
     </a>
     &nbsp;
     <a href="https://www.linkedin.com/in/jvstin47/" target="_blank">
@@ -60,7 +60,7 @@ On the technical side, I work with **HTML5, CSS3, C, Python**, and basic JavaScr
 
 > Multi-page responsive portfolio featuring light/dark themes, dynamic highlight color presets, mobile corner speed-dial navigation, and interactive project previews.
 >
-> **Links:** [Live Site ↗](https://jvstin47.github.io/47/) · [Repository ↗](https://github.com/jvstin47/47)
+> **Links:** [Live Site ↗](https://jvstin47.vercel.app) · [Repository ↗](https://github.com/jvstin47/47)
 
 </details>
 
@@ -104,13 +104,13 @@ On the technical side, I work with **HTML5, CSS3, C, Python**, and basic JavaScr
 
 </details>
 
-<details>
-<summary>🛰️ <b>Phoenix X — Search &amp; Rescue Drone Concept</b> — <i>SIH 2026 Institution-Level Selection</i></summary>
+<details open>
+<summary>🛰️ <b>Phoenix X — Search &amp; Rescue Drone Concept</b> — <i>YIP 9.0 Preliminary Winner (K-DISC) · SIH 2026</i></summary>
 <br/>
 
-> Disaster-response UAV systems concept selected at the college level for Smart India Hackathon 2026, paired with a web cockpit UI prototype.
+> Disaster-response UAV systems concept selected as a **Preliminary Winner in K-DISC YIP 9.0 (Category 2–4)** and at the college level for Smart India Hackathon 2026, paired with a web cockpit UI prototype.
 >
-> **Links:** [Cockpit Demo ↗](https://phoenix-sar-uav.vercel.app) · [Repository ↗](https://github.com/jvstin47/Phoenix-SIH26177-SAR-UAV) · [Case Study ↗](https://jvstin47.github.io/47/projects.html#p8)
+> **Links:** [Cockpit Demo ↗](https://phoenix-sar-uav.vercel.app) · [Repository ↗](https://github.com/jvstin47/Phoenix-SIH26177-SAR-UAV) · [Case Study ↗](https://jvstin47.vercel.app/projects.html#p8)
 
 </details>
 
