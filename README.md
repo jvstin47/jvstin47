@@ -95,12 +95,12 @@ On the technical side, I work with **HTML5, CSS3, C, Python**, and basic JavaScr
 </details>
 
 <details>
-<summary>🚑 <b>AroggyaGram-3 — Community Crisis Triage Prototype</b> — <i>1st Place Winner, ACM Vibefest 2026</i></summary>
+<summary>🚑 <b>AroggyaGram-3 — Android Crisis Triage App</b> — <i>1st Place Winner, ACM Vibefest 2026</i></summary>
 <br/>
 
-> Rapidly prototyped crisis request triage web app built during the 24-hour ACM Vibefest 2026 hackathon.
+> Crisis request triage Android app (React + Capacitor APK + Supabase) built during the 24-hour ACM Vibefest 2026 hackathon, paired with an interactive web pitch deck &amp; simulator.
 >
-> **Links:** [Repository ↗](https://github.com/jvstin47/AroggyaGram-3) · [Case Study ↗](https://jvstin47.github.io/47/projects.html#p1)
+> **Links:** [Live Demo ↗](https://aroggyagram-3.vercel.app) · [Repository ↗](https://github.com/jvstin47/AroggyaGram-3) · [Case Study ↗](https://jvstin47.vercel.app/projects.html#p1)
 
 </details>
 
