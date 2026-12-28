@@ -38,20 +38,34 @@
 
   <style>
     @keyframes floatLeft {
-      0%, 100% { transform: translate(0px, 0px); }
-      50% { transform: translate(0px, -4px); }
+      0%, 100% { transform: translate(0px, 2px) rotate(-2.5deg); }
+      50% { transform: translate(0px, -2px) rotate(-3deg); }
     }
     @keyframes floatCenter {
       0%, 100% { transform: translate(0px, 0px); }
-      50% { transform: translate(0px, -6px); }
+      50% { transform: translate(0px, -5px); }
     }
     @keyframes floatRight {
-      0%, 100% { transform: translate(0px, 0px); }
-      50% { transform: translate(0px, -4px); }
+      0%, 100% { transform: translate(0px, 2px) rotate(2.5deg); }
+      50% { transform: translate(0px, -2px) rotate(3deg); }
     }
-    .f-left { animation: floatLeft 5.2s ease-in-out infinite; }
-    .f-center { animation: floatCenter 4.8s ease-in-out infinite 0.35s; }
-    .f-right { animation: floatRight 5.4s ease-in-out infinite 0.7s; }
+    .f-left {
+      transform-box: fill-box;
+      transform-origin: center;
+      transform: translate(0px, 2px) rotate(-2.5deg);
+      animation: floatLeft 5.2s ease-in-out infinite both;
+    }
+    .f-center {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: floatCenter 4.8s ease-in-out infinite 0.35s both;
+    }
+    .f-right {
+      transform-box: fill-box;
+      transform-origin: center;
+      transform: translate(0px, 2px) rotate(2.5deg);
+      animation: floatRight 5.4s ease-in-out infinite 0.7s both;
+    }
 
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; }
