@@ -32,7 +32,7 @@
 
 ### About Me
 
-I am a **2nd-year B.Tech Computer Science & Engineering student** at **Amal Jyothi College of Engineering (Autonomous)** in Kerala, India (Principal's Honours List), and **Partner at NEXIGEN STUDIOS**.
+I am a **2nd-year B.Tech Computer Science & Engineering student** at **Amal Jyothi College of Engineering (Autonomous)** in Kerala, India, and **Partner at NEXIGEN STUDIOS**.
 
 I focus on web development (**HTML5, CSS3**), programming in **C and Python**, and hackathon prototyping, alongside **UI design (Figma, Canva)** and **2+ years of campus video editing (DaVinci Resolve, Kdenlive)**. I also regularly build with AI tools from **Google (AI Studio, Stitch, Flow, Lyria), OpenAI, and Anthropic**, plus IBM and AMD AI tools in hackathons.
 
